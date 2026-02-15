@@ -1,0 +1,6 @@
+.page { padding: var(--space-xl) var(--container-margin); min-height: 60vh; }
+.header { margin-bottom: var(--space-xl); }
+.title { font-family: var(--font-display); font-size: 24px; font-style: italic; color: var(--color-primary); }
+.lead { font-size: 14px; color: var(--color-text-muted); }
+.content { max-width: 480px; display: flex; flex-direction: column; gap: var(--space-sm); }
+.card { display: block; padding: 16px; border: 0.5px solid var(--color-border); font-size: 15px; color: var(--color-primary); }

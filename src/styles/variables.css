@@ -1,0 +1,49 @@
+/* HELLENSTEIN Design System - Variables */
+:root {
+  /* Primary (Monochrome) */
+  --color-primary: #111111;
+  --color-bg: #FDFDFD;
+  
+  /* Texture Palette */
+  --color-stone: #E5E5E5;
+  --color-linen: #D4CDC5;
+  --color-accent: #E05D26;
+  
+  /* UI */
+  --color-text: #111111;
+  --color-text-muted: #666666;
+  --color-border: #E5E5E5;
+  
+  /* Spacing (Grid: 12col, gutter 24px, margin 80px desktop) */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 80px;
+  --container-max: 1600px;
+  --container-margin: 80px;
+  --gutter: 24px;
+  
+  /* Typography scale */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-slow: 0.6s;
+  --duration-normal: 0.3s;
+}
+
+@media (max-width: 1439px) {
+  :root {
+    --container-margin: 40px;
+    --gutter: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --container-margin: 20px;
+    --gutter: 16px;
+  }
+}

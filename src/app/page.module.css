@@ -1,0 +1,8 @@
+.page {
+  min-height: 100vh;
+}
+
+.page main {
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,1 @@
+export { SignatureCollectionSection } from "./SignatureCollectionSection";

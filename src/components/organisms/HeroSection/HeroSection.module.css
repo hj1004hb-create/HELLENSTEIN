@@ -1,0 +1,64 @@
+.section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.bgWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.bgImage {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(165deg, rgba(253, 253, 253, 0.4) 0%, rgba(244, 242, 239, 0.3) 50%, transparent 100%),
+    url("/images/hero-bg.jpg") center / cover no-repeat;
+  background-color: #f5f2ee;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: var(--container-margin);
+  max-width: 900px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  text-transform: uppercase;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 10vw, 96px);
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-primary);
+  margin-bottom: var(--space-md);
+}
+
+.subtitle {
+  font-size: clamp(14px, 2vw, 16px);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  letter-spacing: 0.02em;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .content {
+    padding: var(--space-xl) var(--container-margin);
+  }
+}

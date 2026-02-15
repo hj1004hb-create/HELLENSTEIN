@@ -1,0 +1,9 @@
+.page { padding: var(--space-xl) var(--container-margin); min-height: 60vh; }
+.article { max-width: 720px; margin: 0 auto; }
+.eyebrow { font-size: 12px; letter-spacing: 0.3em; color: var(--color-text-muted); margin-bottom: var(--space-sm); }
+.title { font-family: var(--font-display); font-size: 28px; font-style: italic; color: var(--color-primary); margin-bottom: var(--space-lg); }
+.list { display: flex; flex-direction: column; gap: var(--space-md); }
+.item { padding-bottom: var(--space-md); border-bottom: 0.5px solid var(--color-border); }
+.item h3 { font-size: 15px; font-weight: 500; color: var(--color-primary); margin-bottom: var(--space-xs); }
+.item p { font-size: 14px; line-height: 1.6; color: var(--color-text-muted); }
+.link { display: inline-block; margin-top: var(--space-xl); font-size: 14px; color: var(--color-accent); text-decoration: underline; }
